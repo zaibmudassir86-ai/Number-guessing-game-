@@ -1,0 +1,3 @@
+s = "mudassir zaib"
+s.count("aeiou")
+print(s)

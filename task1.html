@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+
+  <style>
+    /* simple body setup */
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #0b5c59;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial;
+    }
+
+    /* main box */
+    .box {
+      background: #063f3d;
+      width: 330px;
+      padding: 28px;
+      border-radius: 7px;
+      color: #fff;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .text {
+      text-align: center;
+      font-size: 14px;
+      margin-bottom: 20px;
+      color: #d8f3f2;
+    }
+
+    label {
+      font-size: 13px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      margin-bottom: 14px;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      margin-bottom: 18px;
+    }
+
+    .row a {
+      color: #9fe3e0;
+      text-decoration: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .bottom {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .bottom a {
+      color: #9fe3e0;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>Sign in</h2>
+    <div class="text">
+      Use your username and password to login
+    </div>
+
+    <label>Username</label>
+    <input type="text" placeholder="Type your username">
+
+    <label>Password</label>
+    <input type="password" placeholder="Type your password">
+
+    <div class="row">
+      <label>
+        <input type="checkbox"> remember me
+      </label>
+      <a href="#">forgot password?</a>
+    </div>
+
+    <button>Login</button>
+
+    <div class="bottom">
+      Not a member?
+      <a href="#">register here</a>
+    </div>
+  </div>
+
+</body>
+</html>
